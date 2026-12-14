@@ -1,0 +1,17 @@
+# Copyright (c) 2026 naosurobot-crypto (Mayu)
+# SPDX-License-Identifier: Apache-2.0
+[Unit]
+Description=POCHAKEN AI Companion Robot
+
+[Service]
+Type=simple
+User=root
+Environment=HOME=/root
+WorkingDirectory=/app/pydev_demo/07_usb_camera_sample
+ExecStart=/bin/bash /app/pydev_demo/07_usb_camera_sample/start_pochaken.sh
+KillMode=control-group
+TimeoutStopSec=10
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
