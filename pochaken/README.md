@@ -41,7 +41,7 @@ The `src/` directory contains the RDK Python scripts; `firmware/` contains both 
 ## Demo and showcase
 
 - Stage 2 revision: https://github.com/D-Robotics/Robotics-Dream-Keeper-Challenge-Winter/pull/32
-- Public demo video: [GitHub Release v1.0.0](https://github.com/naosurobot-crypto/rdk-challenge-2026/releases/tag/v1.0.0) (download the MOV asset to play).
+- Public demo video: [GitHub Release v1.0.0](https://github.com/naosurobot-crypto/rdk-challenge-2026/releases/tag/v1.0.0). Under **Assets**, download the video with the highest version number in its filename. Choose the `JP` MP4 for Japanese narration when available.
 - Final Stage 3 showcase (submitted for review): https://github.com/D-Robotics/Robotics-Dream-Keeper-Challenge-Winter/pull/34
 
 ## License
